@@ -2,8 +2,11 @@
 
 # Python
 api/.venv/
+api/venv/
 api/__pycache__/
+api/tests/__pycache__/
 *.pyc
+.env
 
 # Node / Vite
 web/node_modules/
