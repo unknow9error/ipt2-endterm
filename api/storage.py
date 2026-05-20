@@ -122,5 +122,5 @@ class PostgresMirror:
                     )
                 connection.commit()
             self.last_error = None
-        except Exception as exc:  # pragma: no cover - depends on local PostgreSQL service
+        except Exception as exc:
             self.last_error = str(exc)
