@@ -1,0 +1,10 @@
+.DS_Store
+
+# Python
+api/.venv/
+api/__pycache__/
+*.pyc
+
+# Node / Vite
+web/node_modules/
+web/dist/
